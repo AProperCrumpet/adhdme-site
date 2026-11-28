@@ -1,0 +1,84 @@
+/* ADHDMe's website: the app's night sky and Apple's system font. */
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #0c1028;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0c1028 0%, #181c5b 100%) fixed;
+  color: #efeaff;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 40em;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+}
+
+.panel {
+  background: rgba(166, 102, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-top-color: rgba(255, 255, 255, 0.4);
+  border-radius: 26px;
+  padding: 24px 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.quiet {
+  color: #bfb7ea;
+}
+
+strong {
+  font-weight: 600;
+}
+
+a {
+  color: #c9b8ff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid #c9b8ff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+nav {
+  margin-top: 24px;
+  text-align: center;
+  color: #bfb7ea;
+}
+
+nav a {
+  display: inline-block;
+  padding: 12px 8px;
+}
